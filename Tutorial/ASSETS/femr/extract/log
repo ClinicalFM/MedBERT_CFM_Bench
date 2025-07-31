@@ -1,0 +1,4 @@
+2025-07-23 14:43:25,147 [MainThread  ] [INFO ]  Extracting from OMOP with arguments Namespace(simple_source='../Data_Prep/data', target_location='/data/mghebranious1/summer_2025/redone_ehrshot/Tutorial/ASSETS/femr/extract', temp_location='/data/mghebranious1/summer_2025/redone_ehrshot/Tutorial/ASSETS/femr/logs', num_threads=20, athena_download='../ASSETS/athena_download')
+2025-07-23 14:43:25,148 [MainThread  ] [INFO ]  Converting to events
+2025-07-23 14:47:14,514 [MainThread  ] [INFO ]  Converting to patients
+2025-07-23 14:47:15,428 [MainThread  ] [INFO ]  Converting to extract

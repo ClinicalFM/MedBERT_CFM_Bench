@@ -1,0 +1,5 @@
+2025-07-23 14:49:31,906 [MainThread  ] [INFO ]  Preparing batches with Namespace(directory='../ASSETS/features/clmbr_batches', data_path='../ASSETS/femr/extract', dictionary_path='../ASSETS/models/clmbr/dictionary', task='labeled_patients', transformer_vocab_size=65536, clmbr_survival_dictionary_path=None, labeled_patients_path='../ASSETS/benchmark/all_labels.csv', is_hierarchical=False, seed=97, val_start=70, test_start=85, batch_size=131072, note_embedding_data=None, limit_to_patients_file=None, limit_before_date=None, num_clmbr_tasks=8192)
+2025-07-23 14:49:35,178 [MainThread  ] [INFO ]  Wrote config ...
+2025-07-23 14:49:35,178 [MainThread  ] [INFO ]  Starting to load
+2025-07-23 14:49:53,427 [MainThread  ] [INFO ]  Loaded
+2025-07-23 14:50:01,555 [MainThread  ] [INFO ]  Number of train patients 6

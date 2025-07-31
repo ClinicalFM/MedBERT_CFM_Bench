@@ -1,0 +1,42 @@
+{
+  "labeling_function": "new_pancan",
+  "sub_task": "new_pancan",
+  "model": "count",
+  "head": "bi-gru",
+  "replicate": 0,
+  "k": 1,
+  "scores": {
+    "auroc": {
+      "score": 0.6087155963302753,
+      "score_val": 1.0,
+      "score_train": 1.0,
+      "std": 0.061524879041719924,
+      "lower": 0.49774749296808124,
+      "mean": 0.6104316156440194,
+      "upper": 0.7354982900557011
+    },
+    "brier": {
+      "score": 0.4344965123837248,
+      "score_val": 0.3488966967620968,
+      "score_train": 0.00022311814965474174,
+      "std": 0.022823297344178754,
+      "lower": 0.3882024555455519,
+      "mean": 0.43439887016055556,
+      "upper": 0.47715479842680764
+    },
+    "auprc": {
+      "score": 0.059160706785088626,
+      "score_val": 1.0,
+      "score_train": 1.0,
+      "std": 0.025796086424935315,
+      "lower": 0.030391646076795904,
+      "mean": 0.07005757852142863,
+      "upper": 0.13298430098029418
+    }
+  },
+  "model_hparams": {
+    "type": "BiGRUClassifier",
+    "hidden_dim": 128,
+    "num_layers": 1
+  }
+}

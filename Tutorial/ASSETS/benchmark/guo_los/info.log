@@ -1,0 +1,16 @@
+2025-07-23 12:56:04.883 | INFO     | __main__:<module>:121 - Task: guo_los
+2025-07-23 12:56:04.883 | INFO     | __main__:<module>:122 - Loading patient database from: ../ASSETS/femr/extract
+2025-07-23 12:56:04.883 | INFO     | __main__:<module>:123 - Saving one label per patient? No
+2025-07-23 12:56:04.884 | INFO     | __main__:<module>:124 - Saving output to: ../ASSETS/benchmark/guo_los
+2025-07-23 12:56:04.884 | INFO     | __main__:<module>:125 - # of threads: 20
+2025-07-23 12:56:04.901 | INFO     | __main__:<module>:130 - Start | Load PatientDatabase
+2025-07-23 12:56:04.901 | INFO     | __main__:<module>:133 - Finish | Load PatientDatabase
+2025-07-23 12:56:04.901 | INFO     | __main__:<module>:183 - Start | Label patients
+2025-07-23 12:56:08.585 | INFO     | __main__:<module>:209 - Finish | Label patients
+2025-07-23 12:56:08.596 | INFO     | __main__:<module>:225 - Saving labeled patients to `../ASSETS/benchmark/guo_los/unfiltered_labeled_patients.csv`
+2025-07-23 12:56:08.657 | INFO     | __main__:<module>:230 - LabeledPatient stats:
+Total # of patients = 1163
+Total # of patients with at least one label = 459
+Total # of labels = 2437
+Total # of positive labels = 67
+2025-07-23 12:56:08.657 | SUCCESS  | __main__:<module>:235 - Done!

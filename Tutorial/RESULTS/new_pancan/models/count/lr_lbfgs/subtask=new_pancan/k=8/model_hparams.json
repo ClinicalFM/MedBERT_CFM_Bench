@@ -1,0 +1,54 @@
+{
+  "labeling_function": "new_pancan",
+  "sub_task": "new_pancan",
+  "model": "count",
+  "head": "lr_lbfgs",
+  "replicate": 0,
+  "k": 8,
+  "scores": {
+    "auroc": {
+      "score": 0.8880733944954129,
+      "score_val": 1.0,
+      "score_train": 1.0,
+      "std": 0.03604283184549025,
+      "lower": 0.809304988050266,
+      "mean": 0.8887510140622614,
+      "upper": 0.9497072072072072
+    },
+    "brier": {
+      "score": 0.2499999169031241,
+      "score_val": 0.24999996889083897,
+      "score_train": 0.2499999228438404,
+      "std": 4.843633377176697e-09,
+      "lower": 0.2499999067525787,
+      "mean": 0.24999991685583609,
+      "upper": 0.2499999262420746
+    },
+    "auprc": {
+      "score": 0.22308079888322851,
+      "score_val": 1.0,
+      "score_train": 1.0,
+      "std": 0.08619733873414043,
+      "lower": 0.11159253007823167,
+      "mean": 0.2549978272758567,
+      "upper": 0.4511281906907494
+    }
+  },
+  "model_hparams": {
+    "C": 1e-08,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 100,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

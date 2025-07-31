@@ -1,0 +1,16 @@
+2025-07-23 14:47:47.701 | INFO     | __main__:<module>:121 - Task: new_pancan
+2025-07-23 14:47:47.701 | INFO     | __main__:<module>:122 - Loading patient database from: ../ASSETS/femr/extract
+2025-07-23 14:47:47.701 | INFO     | __main__:<module>:123 - Saving one label per patient? No
+2025-07-23 14:47:47.701 | INFO     | __main__:<module>:124 - Saving output to: ../ASSETS/benchmark/new_pancan
+2025-07-23 14:47:47.701 | INFO     | __main__:<module>:125 - # of threads: 20
+2025-07-23 14:47:47.718 | INFO     | __main__:<module>:130 - Start | Load PatientDatabase
+2025-07-23 14:47:47.718 | INFO     | __main__:<module>:133 - Finish | Load PatientDatabase
+2025-07-23 14:47:47.721 | INFO     | __main__:<module>:183 - Start | Label patients
+2025-07-23 14:47:52.002 | INFO     | __main__:<module>:209 - Finish | Label patients
+2025-07-23 14:47:52.095 | INFO     | __main__:<module>:225 - Saving labeled patients to `../ASSETS/benchmark/new_pancan/unfiltered_labeled_patients.csv`
+2025-07-23 14:47:52.732 | INFO     | __main__:<module>:230 - LabeledPatient stats:
+Total # of patients = 1163
+Total # of patients with at least one label = 1157
+Total # of labels = 59032
+Total # of positive labels = 111
+2025-07-23 14:47:52.733 | SUCCESS  | __main__:<module>:235 - Done!

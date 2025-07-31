@@ -1,0 +1,8 @@
+{
+    "path_to_database": "../ASSETS/femr/extract",
+    "path_to_labels_dir": "../ASSETS/benchmark",
+    "path_to_chexpert_csv": null,
+    "labeling_function": "guo_los",
+    "is_sample_one_label_per_patient": false,
+    "num_threads": 20
+}
